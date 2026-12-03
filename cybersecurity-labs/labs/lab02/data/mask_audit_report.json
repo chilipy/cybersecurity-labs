@@ -1,0 +1,38 @@
+{
+    "total_passwords": 50000,
+    "weak_passwords": 10000,
+    "weak_percentage": 20.0,
+    "average_length": 8.8,
+    "top_masks": [
+        {
+            "mask": "Lowercase-Digit (LdLd)",
+            "count": 10000,
+            "percentage": 20.0,
+            "example": "password123"
+        },
+        {
+            "mask": "All-Lowercase (LLLL)",
+            "count": 10000,
+            "percentage": 20.0,
+            "example": "admin"
+        },
+        {
+            "mask": "Upper-Lower-Digit (UlLd)",
+            "count": 10000,
+            "percentage": 20.0,
+            "example": "Password123"
+        },
+        {
+            "mask": "All-Digits (dddd)",
+            "count": 10000,
+            "percentage": 20.0,
+            "example": "12345678"
+        },
+        {
+            "mask": "Complex (Upper-Lower-Digit-Special)",
+            "count": 10000,
+            "percentage": 20.0,
+            "example": "P@ssw0rd!"
+        }
+    ]
+}

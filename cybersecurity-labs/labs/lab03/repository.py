@@ -46,7 +46,9 @@ def list_categories() -> list[dict]:
     try:
         with closing(get_connection()) as connection:
             connection.row_factory = sqlite3.Row
-            rows = connection.execute("SELECT id, name FROM categories ORDER BY id ASC").fetchall()
+            rows = connection.execute(
+                "SELECT id, name FROM categories ORDER BY id ASC"
+            ).fetchall()
             return [dict(row) for row in rows]
     except sqlite3.Error as exc:
         logger.error("Помилка читання категорій: %s", exc)
@@ -59,7 +61,9 @@ def create_category(name: str) -> dict:
         with closing(get_connection()) as connection:
             connection.row_factory = sqlite3.Row
             with connection:
-                cursor = connection.execute("INSERT INTO categories (name) VALUES (?)", (name,))
+                cursor = connection.execute(
+                    "INSERT INTO categories (name) VALUES (?)", (name,)
+                )
             row = connection.execute(
                 "SELECT id, name FROM categories WHERE id = ?",
                 (cursor.lastrowid,),
@@ -76,15 +80,21 @@ def delete_category(category_id: int) -> None:
     """Видалити категорію за id, якщо вона порожня."""
     try:
         with closing(get_connection()) as connection:
-            exists = connection.execute("SELECT 1 FROM categories WHERE id = ?", (category_id,)).fetchone()
+            exists = connection.execute(
+                "SELECT 1 FROM categories WHERE id = ?", (category_id,)
+            ).fetchone()
             if exists is None:
                 raise NotFoundError("Категорію не знайдено.")
             with connection:
-                connection.execute("DELETE FROM categories WHERE id = ?", (category_id,))
+                connection.execute(
+                    "DELETE FROM categories WHERE id = ?", (category_id,)
+                )
     except NotFoundError:
         raise
     except sqlite3.IntegrityError as exc:
-        raise ConflictError("Категорія містить записи та не може бути видалена.") from exc
+        raise ConflictError(
+            "Категорія містить записи та не може бути видалена."
+        ) from exc
     except sqlite3.Error as exc:
         logger.error("Помилка видалення категорії %s: %s", category_id, exc)
         raise DatabaseOperationError("Не вдалося видалити категорію.") from exc
@@ -158,11 +168,15 @@ def get_record(record_id: int) -> dict:
         raise DatabaseOperationError("Не вдалося отримати запис.") from exc
 
 
-def create_record(*, code: str, title: str, category_id: int, value: int, status: str) -> dict:
+def create_record(
+    *, code: str, title: str, category_id: int, value: int, status: str
+) -> dict:
     """Створити запис та повернути його разом із category_name."""
     try:
         with closing(get_connection()) as connection:
-            cat_exists = connection.execute("SELECT 1 FROM categories WHERE id = ?", (category_id,)).fetchone()
+            cat_exists = connection.execute(
+                "SELECT 1 FROM categories WHERE id = ?", (category_id,)
+            ).fetchone()
             if cat_exists is None:
                 raise NotFoundError("Вказану категорію не знайдено.")
             with connection:
@@ -198,9 +212,19 @@ def replace_record(
     """Повністю замінити змінювані поля запису зі збереженням id."""
     try:
         with closing(get_connection()) as connection:
-            if connection.execute("SELECT 1 FROM records WHERE id = ?", (record_id,)).fetchone() is None:
+            if (
+                connection.execute(
+                    "SELECT 1 FROM records WHERE id = ?", (record_id,)
+                ).fetchone()
+                is None
+            ):
                 raise NotFoundError("Запис не знайдено.")
-            if connection.execute("SELECT 1 FROM categories WHERE id = ?", (category_id,)).fetchone() is None:
+            if (
+                connection.execute(
+                    "SELECT 1 FROM categories WHERE id = ?", (category_id,)
+                ).fetchone()
+                is None
+            ):
                 raise NotFoundError("Вказану категорію не знайдено.")
             with connection:
                 connection.execute(
@@ -229,7 +253,9 @@ def delete_record(record_id: int) -> None:
     try:
         with closing(get_connection()) as connection:
             with connection:
-                cursor = connection.execute("DELETE FROM records WHERE id = ?", (record_id,))
+                cursor = connection.execute(
+                    "DELETE FROM records WHERE id = ?", (record_id,)
+                )
             if cursor.rowcount == 0:
                 raise NotFoundError("Запис не знайдено.")
     except NotFoundError:
@@ -251,7 +277,12 @@ def create_records_bulk(items: list[dict]) -> list[dict]:
     try:
         with closing(get_connection()) as connection:
             for cat_id in {item["category_id"] for item in items}:
-                if connection.execute("SELECT 1 FROM categories WHERE id = ?", (cat_id,)).fetchone() is None:
+                if (
+                    connection.execute(
+                        "SELECT 1 FROM categories WHERE id = ?", (cat_id,)
+                    ).fetchone()
+                    is None
+                ):
                     raise NotFoundError(f"Категорію з id={cat_id} не знайдено.")
 
             created_ids: list[int] = []

@@ -72,8 +72,14 @@ def _parse_records(
 
         if not isinstance(title, str) or not (3 <= len(title.strip()) <= 120):
             raise ValueError("Поле 'title' має містити від 3 до 120 символів.")
-        if type(category_id) is not int or category_id <= 0 or category_id not in valid_category_ids:
-            raise ValueError("Поле 'category_id' має вказувати на наявну категорію з id > 0.")
+        if (
+            type(category_id) is not int
+            or category_id <= 0
+            or category_id not in valid_category_ids
+        ):
+            raise ValueError(
+                "Поле 'category_id' має вказувати на наявну категорію з id > 0."
+            )
         if type(value) is not int or value < 0:
             raise ValueError("Поле 'value' має бути цілим числом >= 0.")
         if not isinstance(status, str) or status not in VALID_STATUSES:

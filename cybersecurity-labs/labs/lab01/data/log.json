@@ -1,0 +1,242 @@
+[
+    {
+        "event": "login",
+        "user": "ivan_user",
+        "result": "success",
+        "timestamp": "2026-09-25 11:02:44",
+        "args": [
+            "ivan_user",
+            "StrongPass123",
+            "C:\\Users\\Acer\\PycharmProjects\\cybersecurity-labs\\cybersecurity-labs\\labs\\lab01\\data\\users.csv"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "ivan_user",
+        "result": "failure",
+        "timestamp": "2026-09-25 11:02:44",
+        "args": [
+            "ivan_user",
+            "WrongPassword!",
+            "C:\\Users\\Acer\\PycharmProjects\\cybersecurity-labs\\cybersecurity-labs\\labs\\lab01\\data\\users.csv"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "ivan_user",
+        "result": "success",
+        "timestamp": "2026-09-25 11:07:57",
+        "args": [
+            "ivan_user",
+            "StrongPass123",
+            "C:\\Users\\Acer\\PycharmProjects\\cybersecurity-labs\\cybersecurity-labs\\labs\\lab01\\data\\users.csv"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "ivan_user",
+        "result": "failure",
+        "timestamp": "2026-09-25 11:07:57",
+        "args": [
+            "ivan_user",
+            "WrongPassword!",
+            "C:\\Users\\Acer\\PycharmProjects\\cybersecurity-labs\\cybersecurity-labs\\labs\\lab01\\data\\users.csv"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "ivan_user",
+        "result": "success",
+        "timestamp": "2026-09-25 11:25:17",
+        "args": [
+            "ivan_user",
+            "StrongPass123",
+            "C:\\Users\\Acer\\PycharmProjects\\cybersecurity-labs\\cybersecurity-labs\\labs\\lab01\\data\\users.csv"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "ivan_user",
+        "result": "failure",
+        "timestamp": "2026-09-25 11:25:17",
+        "args": [
+            "ivan_user",
+            "WrongPassword!",
+            "C:\\Users\\Acer\\PycharmProjects\\cybersecurity-labs\\cybersecurity-labs\\labs\\lab01\\data\\users.csv"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "ghost_user",
+        "result": "access_denied",
+        "timestamp": "2026-09-25 11:25:17",
+        "args": [
+            "ghost_user",
+            "SomePass123",
+            "non_existent_db.csv"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "ivan_user",
+        "result": "success",
+        "timestamp": "2026-09-25 11:42:03",
+        "args": [
+            "ivan_user",
+            "StrongPass123",
+            "C:\\Users\\Acer\\PycharmProjects\\cybersecurity-labs\\cybersecurity-labs\\labs\\lab01\\data\\users.csv"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "ivan_user",
+        "result": "failure",
+        "timestamp": "2026-09-25 11:42:03",
+        "args": [
+            "ivan_user",
+            "WrongPassword!",
+            "C:\\Users\\Acer\\PycharmProjects\\cybersecurity-labs\\cybersecurity-labs\\labs\\lab01\\data\\users.csv"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "ghost_user",
+        "result": "access_denied",
+        "timestamp": "2026-09-25 11:42:03",
+        "args": [
+            "ghost_user",
+            "SomePass123",
+            "non_existent_db.csv"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "ivan_user",
+        "result": "success",
+        "timestamp": "2026-09-25 11:54:38",
+        "args": [
+            "ivan_user",
+            "StrongPass123",
+            "C:\\Users\\Acer\\PycharmProjects\\cybersecurity-labs\\cybersecurity-labs\\labs\\lab01\\data\\users.csv"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "ivan_user",
+        "result": "failure",
+        "timestamp": "2026-09-25 11:54:38",
+        "args": [
+            "ivan_user",
+            "WrongPassword!",
+            "C:\\Users\\Acer\\PycharmProjects\\cybersecurity-labs\\cybersecurity-labs\\labs\\lab01\\data\\users.csv"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "ghost_user",
+        "result": "failure",
+        "timestamp": "2026-09-25 11:54:38",
+        "args": [
+            "ghost_user",
+            "SomePass123",
+            "non_existent_db.csv"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "ivan_user",
+        "result": "success",
+        "timestamp": "2026-09-25 11:59:04",
+        "args": [
+            "ivan_user",
+            "StrongPass123",
+            "C:\\Users\\Acer\\PycharmProjects\\cybersecurity-labs\\cybersecurity-labs\\labs\\lab01\\data\\users.csv"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "ivan_user",
+        "result": "failure",
+        "timestamp": "2026-09-25 11:59:04",
+        "args": [
+            "ivan_user",
+            "WrongPassword!",
+            "C:\\Users\\Acer\\PycharmProjects\\cybersecurity-labs\\cybersecurity-labs\\labs\\lab01\\data\\users.csv"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "ghost_user",
+        "result": "failure",
+        "timestamp": "2026-09-25 11:59:04",
+        "args": [
+            "ghost_user",
+            "SomePass123",
+            "non_existent_db.csv"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "ivan_user",
+        "result": "success",
+        "timestamp": "2026-09-25 12:01:19",
+        "args": [
+            "ivan_user",
+            "StrongPass123",
+            "C:\\Users\\Acer\\PycharmProjects\\cybersecurity-labs\\cybersecurity-labs\\labs\\lab01\\data\\users.csv"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "ivan_user",
+        "result": "failure",
+        "timestamp": "2026-09-25 12:01:19",
+        "args": [
+            "ivan_user",
+            "WrongPassword!",
+            "C:\\Users\\Acer\\PycharmProjects\\cybersecurity-labs\\cybersecurity-labs\\labs\\lab01\\data\\users.csv"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "ivan_user",
+        "result": "success",
+        "timestamp": "2026-10-12 12:09:15",
+        "args": [
+            "ivan_user",
+            "StrongPass123",
+            "C:\\Users\\Acer\\PycharmProjects\\cybersecurity-labs\\cybersecurity-labs\\labs\\lab01\\data\\users.csv"
+        ],
+        "kwargs": {}
+    },
+    {
+        "event": "login",
+        "user": "ivan_user",
+        "result": "failure",
+        "timestamp": "2026-10-12 12:09:15",
+        "args": [
+            "ivan_user",
+            "WrongPassword!",
+            "C:\\Users\\Acer\\PycharmProjects\\cybersecurity-labs\\cybersecurity-labs\\labs\\lab01\\data\\users.csv"
+        ],
+        "kwargs": {}
+    }
+]
